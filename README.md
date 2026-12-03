@@ -35,7 +35,7 @@ Start with **geoqa** to profile a layer, then let **ovc** find the conflicts. [T
 | Project | What it does | Use it from |
 |---|---|---|
 | [**geoqa**](https://github.com/AmmarYasser455/geoqa) | Profile any geodataset in one line: validity, CRS, duplicates, completeness, a quality score and an HTML report | Python, CLI · [![PyPI](https://img.shields.io/pypi/v/geoqa?style=flat-square&label=PyPI)](https://pypi.org/project/geoqa/) |
-| [**ovc**](https://github.com/AmmarYasser455/ovc) | Find overlapping buildings, buildings on roads and boundary problems; writes a GeoPackage, metrics CSV and web map | Python, CLI |
+| [**ovc**](https://github.com/AmmarYasser455/ovc) | Find gaps and overlaps in polygon layers, plus building–road and boundary conflicts | [Windows app](https://github.com/AmmarYasser455/ovc/releases/latest), Python, CLI |
 | [**ovc-arcgis-pro**](https://github.com/AmmarYasser455/ovc-arcgis-pro) | Five OVC checks as an ArcGIS Pro toolbox: building overlaps, building–road conflicts, road dangles, disconnected roads, self-intersections | ArcGIS Pro |
 | [**horus-qc**](https://github.com/AmmarYasser455/horus-qc) | Building and road QC for grid-based digitising: classified overlaps, roof-to-base shift, keyboard review queue | QGIS 3 & 4 plugin |
 
