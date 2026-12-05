@@ -72,7 +72,7 @@ One job each, with a command-line tool and tests. Install any of them with `pip 
 ## Open-source contributions
 
 <!--START_SECTION:contributions-->
-**5 merged** · **4 in review** · **7 projects** <sub>(updated 04 Dec 2026)</sub>
+**5 merged** · **4 in review** · **7 projects** <sub>(updated 05 Dec 2026)</sub>
 
 #### Merged
 
@@ -99,12 +99,12 @@ One job each, with a command-line tool and tests. Install any of them with `pip 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. Opened PR [#8](https://github.com/AmmarYasser455/geoqa/pull/8) in [AmmarYasser455/geoqa](https://github.com/AmmarYasser455/geoqa)
-2. Released [v2.1.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.1.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-3. Opened PR [#2](https://github.com/AmmarYasser455/horus-qc/pull/2) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-4. Released [v2.0.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.0.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-5. Opened PR [#1](https://github.com/AmmarYasser455/horus-qc/pull/1) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-6. Released [v4.0.1](https://github.com/AmmarYasser455/ovc/releases/tag/v4.0.1) in [AmmarYasser455/ovc](https://github.com/AmmarYasser455/ovc)
+1. Released [v2.2.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.2.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
+2. Opened PR [#3](https://github.com/AmmarYasser455/horus-qc/pull/3) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
+3. Opened PR [#8](https://github.com/AmmarYasser455/geoqa/pull/8) in [AmmarYasser455/geoqa](https://github.com/AmmarYasser455/geoqa)
+4. Released [v2.1.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.1.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
+5. Opened PR [#2](https://github.com/AmmarYasser455/horus-qc/pull/2) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
+6. Released [v2.0.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.0.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
 <!--END_SECTION:activity-->
 
 ---
