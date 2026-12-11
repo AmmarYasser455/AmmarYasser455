@@ -99,12 +99,12 @@ One job each, with a command-line tool and tests. Install any of them with `pip 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. Opened PR [#14](https://github.com/AmmarYasser455/ovc-arcgis-pro/pull/14) in [AmmarYasser455/ovc-arcgis-pro](https://github.com/AmmarYasser455/ovc-arcgis-pro)
-2. Opened PR [#13](https://github.com/AmmarYasser455/ovc-arcgis-pro/pull/13) in [AmmarYasser455/ovc-arcgis-pro](https://github.com/AmmarYasser455/ovc-arcgis-pro)
-3. Opened PR [#25](https://github.com/AmmarYasser455/ovc/pull/25) in [AmmarYasser455/ovc](https://github.com/AmmarYasser455/ovc)
-4. Released [v2.3.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.3.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-5. Opened PR [#4](https://github.com/AmmarYasser455/horus-qc/pull/4) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
-6. Opened PR [#9](https://github.com/AmmarYasser455/geoqa/pull/9) in [AmmarYasser455/geoqa](https://github.com/AmmarYasser455/geoqa)
+1. Opened PR [#10](https://github.com/AmmarYasser455/geoqa/pull/10) in [AmmarYasser455/geoqa](https://github.com/AmmarYasser455/geoqa)
+2. Opened PR [#14](https://github.com/AmmarYasser455/ovc-arcgis-pro/pull/14) in [AmmarYasser455/ovc-arcgis-pro](https://github.com/AmmarYasser455/ovc-arcgis-pro)
+3. Opened PR [#13](https://github.com/AmmarYasser455/ovc-arcgis-pro/pull/13) in [AmmarYasser455/ovc-arcgis-pro](https://github.com/AmmarYasser455/ovc-arcgis-pro)
+4. Opened PR [#25](https://github.com/AmmarYasser455/ovc/pull/25) in [AmmarYasser455/ovc](https://github.com/AmmarYasser455/ovc)
+5. Released [v2.3.0](https://github.com/AmmarYasser455/horus-qc/releases/tag/v2.3.0) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
+6. Opened PR [#4](https://github.com/AmmarYasser455/horus-qc/pull/4) in [AmmarYasser455/horus-qc](https://github.com/AmmarYasser455/horus-qc)
 <!--END_SECTION:activity-->
 
 ---
